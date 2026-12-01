@@ -13,7 +13,7 @@ research, engineering, and real-world impact.
 </p>
 
 <p align="center">
-Currently exploring AI, robotics, quantitative systems, and scalable tools —<br/>
+Currently exploring AI, robotics, quantitative systems, and scalable tools <br/>
 with a strong bias toward things that <b>ship</b>.
 </p>
 
